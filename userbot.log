@@ -1,0 +1,277 @@
+2026-12-13 21:30:55 | автоответ запущен для @top1brawla. Ctrl+C — выход
+2026-12-13 21:31:44 | вход выполнен: @top1brawla (id 9067944877)
+2026-12-13 21:36:42 | поиск от @top1brawla: слов 1
+2026-12-13 21:36:42 | «minecraft читы»: новых 6, всего 6
+[13.12.2026 21:36:53,93] autoreply start 
+2026-12-13 21:36:56 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:36:56,22] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:37:06,11] autoreply start 
+2026-12-13 21:37:07 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:37:07,85] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:37:17,14] autoreply start 
+2026-12-13 21:37:18 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:37:18,98] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:37:29,18] autoreply start 
+2026-12-13 21:37:31 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:37:31,15] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:37:41,14] autoreply start 
+2026-12-13 21:37:42 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:37:43,01] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:37:53,12] autoreply start 
+2026-12-13 21:37:55 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:37:55,81] autoreply stopped, code 1, restart in 10s 
+[13.12.2026 21:38:05,10] autoreply start 
+2026-12-13 21:38:06 | автоответ запущен для @top1brawla. Ctrl+C — выход
+Traceback (most recent call last):
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 337, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 330, in main
+    return asyncio.run(handlers[args.command](args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 274, in cmd_autoreply
+    log(f"автоответ запущен для @{me.username or me.id}. Ctrl+C — выход")
+  File "C:\Users\nursa\Desktop\telegram arch\userbot.py", line 47, in log
+    with LOG_FILE.open("a", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\nursa\\Desktop\\telegram arch\\userbot.log'
+[13.12.2026 21:38:06,77] autoreply stopped, code 1, restart in 10s 
+2026-12-13 21:38:40 | автоответ запущен для @top1brawla. Ctrl+C — выход
+2026-12-13 21:38:55 | автоответ -> 8579015165
+2026-12-13 21:43:54 | кампания от @top1brawla
+2026-12-13 21:43:55 | «roblox читы»: новых 5, всего 5
+2026-12-13 21:43:57 | «minecraft читы»: новых 5, всего 10
+2026-12-13 21:43:59 | найдено групп: 10
+2026-12-13 21:43:59 | уже писали ранее / падали — пропущены; к работе: 10
+2026-12-13 21:44:09 | кампания от @top1brawla
+2026-12-13 21:44:10 | «roblox читы»: новых 5, всего 5
+2026-12-13 21:44:12 | найдено групп: 5
+2026-12-13 21:44:12 | уже писали ранее / падали — пропущены; к работе: 5
+2026-12-13 21:44:12 | [1/2] @mody_chity_skachat: вступил
+2026-12-13 21:44:32 | [1/2] @mody_chity_skachat: пост не ушёл — ChatAdminRequiredError: Chat admin privileges are required to do that in the specified chat (for example, to send a message in a channel which is not yours), or invalid permissions used for the channel or group (caused by SendMessageRequest)
+2026-12-13 21:44:33 | [2/2] @nan_chityrb: вступил
+2026-12-13 21:44:53 | [2/2] @nan_chityrb: писать нельзя (ChatWriteForbiddenError)
+2026-12-13 21:44:53 | итог: вступил 2, написал 0, ошибок 2, пропущено 0
+2026-12-13 21:45:20 | кампания от @top1brawla
+2026-12-13 21:45:20 | «roblox»: новых 7, всего 7
+2026-12-13 21:45:22 | «minecraft»: новых 9, всего 16
+2026-12-13 21:45:24 | найдено всего: 16
+2026-12-13 21:45:24 | каналы (писать нельзя) отброшены: 16, осталось чатов: 0
+2026-12-13 21:45:24 | уже писали ранее / падали — пропущены; к работе: 0
+2026-12-13 21:46:15 | кампания от @top1brawla
+2026-12-13 21:46:27 | «roblox»: чатов новых 3 (каналов просмотрено 8), всего 3
+2026-12-13 21:46:42 | «minecraft»: чатов новых 4 (каналов просмотрено 9), всего 7
+2026-12-13 21:46:44 | найдено чатов: 7
+2026-12-13 21:46:44 | уже обработанные пропущены; к работе: 7
+2026-12-13 21:46:52 | кампания от @top1brawla
+2026-12-13 21:47:03 | «roblox»: чатов новых 3 (каналов просмотрено 8), всего 3
+2026-12-13 21:47:18 | «minecraft»: чатов новых 4 (каналов просмотрено 9), всего 7
+2026-12-13 21:47:20 | найдено чатов: 7
+2026-12-13 21:47:20 | уже обработанные пропущены; к работе: 7
+2026-12-13 21:47:20 | [1/2] @RobloxTalks: заявка отправлена, пост пропущен
+2026-12-13 21:47:25 | [2/2] @ukradi_breinrota10: вступил
+2026-12-13 21:47:45 | [2/2] @ukradi_breinrota10: отправлено
+2026-12-13 21:47:45 | итог: вступил 1, написал 1, ошибок 1
+2026-12-13 21:48:04 | автоответ запущен для @top1brawla. Ctrl+C — выход
+2026-12-13 21:48:12 | автоответ -> 8579015165
+2026-12-13 21:52:08 | вышел из канала @mody_chity_skachat
+2026-12-13 21:52:11 | не вышел: UserNotParticipantError
+2026-12-13 21:52:25 | запуск от @top1brawla
+2026-12-13 21:52:25 | автоответ включён, кулдаун 60 c на человека
+2026-12-13 21:52:39 | «minecraft»: групп новых 4 | каналов без чата пропущено 5 | всего групп 4
+2026-12-13 21:52:53 | «roblox»: групп новых 3 | каналов без чата пропущено 5 | всего групп 7
+2026-12-13 21:53:07 | «bedrock»: групп новых 4 | каналов без чата пропущено 3 | всего групп 11
+2026-12-13 21:53:10 | групп найдено: 11
+2026-12-13 21:53:10 | уже обработанные пропущены; к работе: 9
+2026-12-13 21:53:10 | автоответ работает, кампания завершена. Ctrl+C — выход
+2026-12-13 21:57:47 | запуск от @top1brawla
+2026-12-13 21:57:47 | автоответ включён, кулдаун 60 c на человека
+2026-12-13 21:58:00 | «minecraft»: групп новых 4 | каналов без чата пропущено 5 | всего групп 4
+2026-12-13 21:58:03 | групп найдено: 4
+2026-12-13 21:58:03 | уже обработанные пропущены; к работе: 4
+2026-12-13 21:58:03 | [1/1] id:1278696794: это канал, а не группа — пропуск (не подписываюсь)
+2026-12-13 21:58:03 | итог кампании: вступил 0, написал 0, ошибок 1
+2026-12-13 21:58:14 | запуск от @top1brawla
+2026-12-13 21:58:14 | автоответ включён, кулдаун 60 c на человека
+2026-12-13 21:58:27 | «minecraft»: групп новых 4 | каналов без чата пропущено 5 | всего групп 4
+2026-12-13 21:58:41 | «roblox»: групп новых 3 | каналов без чата пропущено 5 | всего групп 7
+2026-12-13 21:58:44 | групп найдено: 7
+2026-12-13 21:58:44 | уже обработанные пропущены; к работе: 4
+2026-12-13 21:58:44 | [1/3] id:2597244604: это канал, а не группа — пропуск (не подписываюсь)
+2026-12-13 21:58:45 | [2/3] id:2112681664: это канал, а не группа — пропуск (не подписываюсь)
+2026-12-13 21:58:45 | [3/3] id:1714990792: это канал, а не группа — пропуск (не подписываюсь)
+2026-12-13 21:58:45 | итог кампании: вступил 0, написал 0, ошибок 3
+2026-12-13 21:59:24 | запуск от @top1brawla
+2026-12-13 21:59:24 | автоответ включён, кулдаун 60 c на человека
+2026-12-13 21:59:37 | «minecraft»: групп новых 4 | каналов без чата пропущено 5 | всего групп 4
+2026-12-13 21:59:52 | «roblox»: групп новых 3 | каналов без чата пропущено 5 | всего групп 7
+2026-12-13 21:59:55 | групп найдено: 7
+2026-12-13 21:59:55 | уже обработанные пропущены; к работе: 1
+2026-12-13 21:59:55 | [1/1] id:1427373315: вступил в группу
+2026-12-13 22:00:03 | [1/1] id:1427373315: отправлено
+2026-12-13 22:00:03 | итог кампании: вступил 1, написал 1, ошибок 0
+2026-12-13 22:23:00 | watch от @top1brawla
+2026-12-13 22:23:00 | автоответ включён, кулдаун 60 c на человека
+2026-12-13 22:23:38 | автоответ -> 8579015165

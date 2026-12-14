@@ -1,0 +1,54 @@
+{
+  "users": {
+    "8579015165": {
+      "username": "debbugerarch",
+      "full_name": "Arch",
+      "last_seen": "2026-12-13T22:09:01+00:00"
+    },
+    "9067944877": {
+      "username": "top1brawla",
+      "full_name": "Лучшие читы на игры",
+      "last_seen": "2026-12-14T10:48:00+00:00"
+    },
+    "8549683752": {
+      "username": "Gro4ikatil",
+      "full_name": "Gro",
+      "last_seen": "2026-12-13T20:23:55+00:00"
+    }
+  },
+  "cheats": [
+    {
+      "id": 2,
+      "name": "Delta Crack 1.21.4\nВНИМАНИЕ❗️ПЕРЕД ЗАПУСКОМ ВЫКЛЮЧАЙТЕ АНТИВИРУСЫ ТАК КАК ОНИ ДЕТЕКТЯТ КРЯК И СКРИПТЫ",
+      "file_id": "BQACAgIAAxkBAAMMax6wuEcZp_qY4lRO75j9BanB36cAAm65AAIGfflIuXx1TRXxmhc9BA",
+      "added_by": 8579015165,
+      "category": "java",
+      "kind": "cheats",
+      "created_at": "2026-12-13T18:45:29+00:00",
+      "downloads": 1
+    }
+  ],
+  "next_cheat_id": 3,
+  "owner_id": 8579015165,
+  "download_events": [
+    {
+      "c": 1,
+      "u": 9067944877,
+      "t": "2026-12-13T14:58:19+00:00"
+    },
+    {
+      "c": 1,
+      "u": 8579015165,
+      "t": "2026-12-13T17:49:55+00:00"
+    },
+    {
+      "c": 2,
+      "u": 8579015165,
+      "t": "2026-12-13T18:45:42+00:00"
+    }
+  ],
+  "subscription": {
+    "main": true,
+    "second": true
+  }
+}
